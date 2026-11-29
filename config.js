@@ -29,7 +29,7 @@ export const RULES = [
   { id: "late", title: "تأخیر در ورود به مدرسه", gems: -3, kind: "penalty" },
   { id: "disorder", title: "بی‌نظمی", gems: -10, kind: "penalty" },
   { id: "activity", title: "مشارکت فعال در فعالیت‌ها", gems: 10, kind: "reward" },
-  { id: "progress", title: "پیشرفت تحصیلی", gems: 10, kind: "reward" },
+  { id: "progress", title: "حضور و غیاب والدین در کارگاه های اموزشی ", gems: 30, kind: "reward" },
   { id: "honor", title: " گرفتن مسئولیت در مدرسه", gems: 50, kind: "reward" },
 ];
 
