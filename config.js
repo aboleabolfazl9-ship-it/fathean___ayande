@@ -25,12 +25,12 @@ export const ADMIN = {
    قوانین امتیاز (جنم) — عدد منفی یعنی کسر، عدد مثبت یعنی پاداش
    -------------------------------------------------------------------------- */
 export const RULES = [
-  { id: "absent", title: "غیبت غیرموجه", gems: -10, kind: "penalty" },
-  { id: "late", title: "تأخیر در ورود به مدرسه", gems: -5, kind: "penalty" },
-  { id: "disorder", title: "بی‌نظمی", gems: -2, kind: "penalty" },
-  { id: "activity", title: "مشارکت فعال در فعالیت‌ها", gems: 5, kind: "reward" },
+  { id: "absent", title: "غیبت غیرموجه", gems: -5, kind: "penalty" },
+  { id: "late", title: "تأخیر در ورود به مدرسه", gems: -3, kind: "penalty" },
+  { id: "disorder", title: "بی‌نظمی", gems: -10, kind: "penalty" },
+  { id: "activity", title: "مشارکت فعال در فعالیت‌ها", gems: 10, kind: "reward" },
   { id: "progress", title: "پیشرفت تحصیلی", gems: 10, kind: "reward" },
-  { id: "honor", title: "رفتار نمونه", gems: 15, kind: "reward" },
+  { id: "honor", title: " گرفتن مسئولیت در مدرسه", gems: 50, kind: "reward" },
 ];
 
 /* --------------------------------------------------------------------------
